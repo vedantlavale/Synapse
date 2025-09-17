@@ -15,8 +15,35 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Synapse",
-  description: "A Next.js app with better-auth authentication",
+  title: "Synapse - Collaborative Content Sharing",
+  description:
+    "Discover, share, and learn with Synapse: A modern platform for collaborative content creation, powered by Next.js and secure authentication. Connect with peers and build knowledge together.",
+  keywords: [
+    "learning",
+    "content sharing",
+    "education",
+    "collaboration",
+    "Next.js",
+    "authentication",
+    "knowledge base",
+  ],
+  authors: [{ name: "Vedant Lavale" }],
+  creator: "Synapse",
+  publisher: "Synapse",
+  openGraph: {
+    title: "Synapse - Collaborative Learning & Content Sharing",
+    description:
+      "Join a community of learners and creators on Synapse. Share insights, explore topics, and grow together.",
+    url: "https://synapse-sage.vercel.app",
+    siteName: "Synapse",
+    locale: "en_US",
+    type: "website",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  viewport: "width=device-width, initial-scale=1",
 };
 
 export default function RootLayout({
